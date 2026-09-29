@@ -1,0 +1,1 @@
+{"mcpServers":{"codebase-context":{"args":["-m","src.server","--root","/path/to/your/repo"],"command":"python","cwd":"/Users/you/code/codebase-context-mcp"}}}
